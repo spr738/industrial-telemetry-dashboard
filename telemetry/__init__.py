@@ -1,0 +1,1 @@
+"""Synthetic industrial telemetry dashboard."""
